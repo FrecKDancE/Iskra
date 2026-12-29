@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Iskra",
-    "slug": "Iskra",
+    "slug": "iskra",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -38,17 +38,18 @@
         }
       },
       "eas": {
-        "projectId": "9e296c63-0f39-42ed-a09a-6f4d6b83183b"
+        "projectId": "3203672d-3247-430f-93aa-c2e40cef2529"
       }
     },
     "runtimeVersion": {
       "policy": "appVersion"
     },
     "updates": {
-      "url": "https://u.expo.dev/9e296c63-0f39-42ed-a09a-6f4d6b83183b",
+      "url": "https://u.expo.dev/3203672d-3247-430f-93aa-c2e40cef2529",
       "enabled": true,
       "checkAutomatically": "ON_LOAD",
       "fallbackToCacheTimeout": 0
-    }
+    },
+    "owner": "freckdance"
   }
 }
